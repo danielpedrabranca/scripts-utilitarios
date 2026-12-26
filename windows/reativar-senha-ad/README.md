@@ -47,4 +47,4 @@ O script grava `pwdLastSet = 0` e em seguida `pwdLastSet = -1`. O AD passa a con
 
 ## Licença
 
-Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
+Distribuído sob a licença [MIT](../../LICENSE), a mesma do repositório.
