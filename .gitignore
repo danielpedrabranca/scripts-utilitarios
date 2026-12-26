@@ -18,3 +18,5 @@ $RECYCLE.BIN/
 # Testes locais (não publicar)
 local/
 teste/
+# Listas com logins reais
+usuarios.txt
